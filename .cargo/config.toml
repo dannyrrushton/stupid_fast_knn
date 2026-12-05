@@ -1,0 +1,3 @@
+# Let the CPU baseline use AVX2/FMA/AVX-512 if the machine has them.
+[build]
+rustflags = ["-C", "target-cpu=native"]
